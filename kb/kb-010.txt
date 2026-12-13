@@ -1,0 +1,3 @@
+id: kb-010
+topic: orders
+text: An order can be cancelled only before it is shipped. Message the support team with your order number as soon as possible. Once shipped, it cannot be cancelled but may be eligible for return.

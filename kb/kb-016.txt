@@ -1,0 +1,3 @@
+id: kb-016
+topic: orders
+text: We deliver to most pin codes across India. Enter your pin code at checkout to confirm. Cold brew is packed in insulated packaging to stay cool during transit.

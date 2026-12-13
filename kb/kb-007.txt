@@ -1,0 +1,3 @@
+id: kb-007
+topic: brewing
+text: Grind size matters: use a coarse grind for cold brew, medium for drip or pour-over, and fine for espresso. Too fine a grind in cold brew makes it bitter and hard to strain.

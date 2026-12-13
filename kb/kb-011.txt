@@ -1,0 +1,3 @@
+id: kb-011
+topic: orders
+text: If a product arrives damaged or wrong, report it within 48 hours of delivery with a photo and the order number. Refunds go to the original payment method in 5–7 business days. Opened cold brew cannot be returned unless damaged.

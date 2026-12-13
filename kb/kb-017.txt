@@ -1,0 +1,3 @@
+id: kb-017
+topic: products
+text: Classic Cold Brew contains only coffee and water, with no added sugar and no preservatives. Flavoured versions such as Hazelnut contain natural flavouring. If you have an allergy, check the product label and consult your doctor.

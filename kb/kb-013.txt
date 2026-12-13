@@ -1,0 +1,3 @@
+id: kb-013
+topic: storage
+text: Keep instant coffee in a tightly closed jar in a cool, dry place. Always use a clean, dry spoon, because moisture makes it clump. Best used within 3 months of opening.
