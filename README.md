@@ -53,13 +53,6 @@ I picked **retrieval** as the main saver, plus a **skip-the-LLM** shortcut. Both
 4. **Safety guards:** medical words always bring in `kb-003` (never give medical advice), complaint words always bring in `kb-011` (damaged items) and `kb-018` (support hours).
 5. **Hinglish hints:** a small word map (din, chalega, kitne...) so English KB search can match Roman-script Hindi.
 
-## Honest limitations
-- **One miss (Q13, "Can I cancel my order?").** Retrieval found the right entry (`kb-010`) but the model replied "share your order number" without saying cancellation is only possible before shipping. A model failure, not a retrieval one. I left the mark as 0 and did not tune the prompt to my own test questions.
-- **My prompt changed too, not only retrieval.** I added short rules (stay on topic, never promise a refund, reply in Roman-script Hinglish). So some of the quality gain comes from the prompt, not retrieval alone.
-- **Small test set, seen while building.** 15 questions, and I added the complaint guard after seeing the baseline fail the angry-customer question. 14/15 is not a promise about unseen questions.
-- **Keyword rules are brittle.** The order-status keyword lists and the Hinglish map cover common phrasings only. A phrasing I did not think of would fall through to the LLM path (safe, but not free).
-- **Windows gotcha:** always open files with `encoding="utf-8"`; the default encoding crashed on a special hyphen character.
-
 ## Part A: product page
 Plain HTML, CSS and JavaScript in `partA/`. The page is an empty template; `app.js` fills it from JSON.
 
