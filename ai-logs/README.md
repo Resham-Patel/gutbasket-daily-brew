@@ -15,4 +15,3 @@ Key moments in the session, in order:
 7. Ran both versions, marked answers by hand, produced the results table.
 8. Simplified the code; re-ran; results changed slightly (Q7 and Q13).
 9. Built Part A; redesigned the hero.
-10. Wrote `AI_NOTES.md` and planned the video.
