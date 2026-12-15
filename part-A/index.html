@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Brew</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="banner" class="banner" hidden></div>
+  <header class="top">Daily Brew</header>
+  <main id="page">
+    <section class="hero">
+      <div id="packs" class="packs"></div>
+      <div>
+        <h1 id="name"></h1>
+        <p id="variant" class="muted"></p>
+        <p id="tagline"></p>
+        <ul id="chips" class="chips"></ul>
+        <p class="price"><strong id="price"></strong> <s id="mrp"></s> <span id="off"></span></p>
+        <button id="add" type="button">Add to cart</button>
+        <p id="added" class="muted"></p>
+      </div>
+    </section>
+    <section><h2>Why you'll like it</h2><ul id="benefits" class="benefits"></ul></section>
+    <section><h2>Ingredients</h2><p id="ingredients"></p></section>
+    <section><h2>How to serve</h2><ol id="serve"></ol></section>
+    <section><h2>Questions</h2><div id="faqs"></div></section>
+    <section><h2>Reviews</h2><p id="rating" class="muted"></p><div id="reviews"></div></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

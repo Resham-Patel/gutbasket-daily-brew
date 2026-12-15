@@ -1,0 +1,70 @@
+{
+  "name": "Daily Brew Classic Cold Brew",
+  "variant": "200 ml × 6 pack",
+  "tagline": "Slow-steeped for 16 hours. Pour it over ice and go.",
+  "price": 540,
+  "mrp": 600,
+  "pack": 6,
+  "color": "#3b2a20",
+  "benefits": [
+    {
+      "title": "Smooth, not bitter",
+      "text": "Steeping in cold water keeps the taste mellow and low in acidity."
+    },
+    {
+      "title": "Ready to drink",
+      "text": "No grinding, no waiting. Open a bottle and pour."
+    },
+    {
+      "title": "Just coffee and water",
+      "text": "No added sugar and no preservatives."
+    }
+  ],
+  "ingredients": "Filtered water, 100% Arabica coffee.",
+  "serve": [
+    "Keep the bottle refrigerated at 2–6°C.",
+    "Shake gently and pour over a glass of ice.",
+    "Drink as it is, or add milk or tonic water."
+  ],
+  "faqs": [
+    {
+      "q": "How long does it last after opening?",
+      "a": "Finish it within 7 days and keep it in the fridge."
+    },
+    {
+      "q": "How much caffeine is in a bottle?",
+      "a": "About 150 mg in one 200 ml bottle."
+    },
+    {
+      "q": "How long can I store unopened bottles?",
+      "a": "Up to 45 days from the manufacturing date on the bottle, refrigerated."
+    },
+    {
+      "q": "How long does delivery take?",
+      "a": "Orders ship in 1–2 business days and arrive in 3–7 business days, depending on your pin code."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Asha R.",
+      "stars": 5,
+      "text": "Smooth and not sour. The 6-pack lasts me the whole week."
+    },
+    {
+      "name": "Rohit K.",
+      "stars": 4,
+      "text": "Great taste. I'd like a bigger pack size."
+    },
+    {
+      "name": "Meera S.",
+      "stars": 5,
+      "text": "Arrived cold and well packed."
+    }
+  ],
+  "tint": "#cfe3e6",
+  "chips": [
+    "150 mg caffeine per bottle",
+    "No added sugar",
+    "Keep at 2–6°C"
+  ]
+}

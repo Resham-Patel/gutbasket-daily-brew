@@ -1,38 +1,29 @@
-# llm.py: one place that talks to Groq. Everything else calls call_llm().
-import os
-import time
+# llm.py: the one place that calls Groq. baseline.py and brewbuddy.py both use call_llm().
+import os, time
 from dotenv import load_dotenv
 from groq import Groq
 
-load_dotenv()  # reads .env locally; the key never lives in code
+load_dotenv()  # reads GROQ_API_KEY from .env
+client = Groq(api_key=os.getenv("GROQ_API_KEY"), timeout=60)
 
-_api_key = os.getenv("GROQ_API_KEY")
-if not _api_key:
-    raise SystemExit("GROQ_API_KEY is missing. Copy .env.example to .env and add your key.")
-
-_client = Groq(api_key=_api_key, timeout=30.0)
-
-# Baseline uses the "big" model on purpose (that is the expensive starting point).
-DEFAULT_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
+MODEL = "openai/gpt-oss-120b"  # Groq retired the Llama 3.x models in Aug 2026
 
 
-def call_llm(system, user, model=None, max_tokens=300):
+def call_llm(system, user, model=MODEL, max_tokens=1024):
     """Returns (answer_text, input_tokens, output_tokens)."""
-    last_err = None
     for attempt in range(3):
         try:
-            resp = _client.chat.completions.create(
-                model=model or DEFAULT_MODEL,
-                messages=[
-                    {"role": "system", "content": system},
-                    {"role": "user", "content": user},
-                ],
+            resp = client.chat.completions.create(
+                model=model,
+                messages=[{"role": "system", "content": system},
+                          {"role": "user", "content": user}],
                 temperature=0.2,
-                max_tokens=max_tokens,
+                max_tokens=max_tokens,  # gpt-oss "thinks" first, so keep this generous
+                extra_body={"reasoning_effort": "low"},
             )
-            text = resp.choices[0].message.content.strip()
+            text = (resp.choices[0].message.content or "").strip()
             return text, resp.usage.prompt_tokens, resp.usage.completion_tokens
-        except Exception as e:  # never print the key; only the error type/message
-            last_err = e
-            time.sleep(2 * (attempt + 1))
-    raise RuntimeError(f"LLM call failed after 3 tries: {type(last_err).__name__}")
+        except Exception as e:
+            print("LLM call failed:", type(e).__name__, e)
+            time.sleep(3)
+    raise RuntimeError("LLM call failed 3 times")

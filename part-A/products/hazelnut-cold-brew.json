@@ -1,0 +1,70 @@
+{
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "variant": "200 ml × 6 pack",
+  "tagline": "Our cold brew with a soft, nutty finish.",
+  "price": 590,
+  "mrp": 650,
+  "pack": 6,
+  "color": "#5a3a22",
+  "benefits": [
+    {
+      "title": "Naturally flavoured",
+      "text": "Made with natural hazelnut flavouring."
+    },
+    {
+      "title": "Tastes sweet, no sugar",
+      "text": "The hazelnut gives a rounder taste without added sugar."
+    },
+    {
+      "title": "Ready to drink",
+      "text": "Open a bottle and pour over ice."
+    }
+  ],
+  "ingredients": "Filtered water, 100% Arabica coffee, natural hazelnut flavouring.",
+  "serve": [
+    "Keep the bottle refrigerated at 2–6°C.",
+    "Shake gently and pour over ice.",
+    "Try it with a splash of oat or regular milk."
+  ],
+  "faqs": [
+    {
+      "q": "Does it contain nuts?",
+      "a": "It uses natural hazelnut flavouring. If you have an allergy, check the label and ask your doctor."
+    },
+    {
+      "q": "How long does it last after opening?",
+      "a": "Finish it within 7 days and keep it in the fridge."
+    },
+    {
+      "q": "How much caffeine is in a bottle?",
+      "a": "About 150 mg in one 200 ml bottle."
+    },
+    {
+      "q": "Can I use a discount code?",
+      "a": "Yes, BREW15 works while the offer is live. One code per order."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Neha P.",
+      "stars": 5,
+      "text": "Tastes like a dessert but isn't too sweet."
+    },
+    {
+      "name": "Karan M.",
+      "stars": 4,
+      "text": "Lovely with milk. The hazelnut flavour is mild."
+    },
+    {
+      "name": "Divya S.",
+      "stars": 5,
+      "text": "My favourite of the range."
+    }
+  ],
+  "tint": "#f0e0c8",
+  "chips": [
+    "150 mg caffeine per bottle",
+    "Natural hazelnut flavour",
+    "Keep at 2–6°C"
+  ]
+}

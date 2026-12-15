@@ -1,0 +1,44 @@
+:root { --bg:#eef2f3; --ink:#14262b; --muted:#5b6b70; --accent:#b5701a; --line:#d3dcde; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 system-ui, sans-serif; }
+h1, h2, .top { font-family: Fraunces, Georgia, serif; line-height:1.15; }
+h1 { font-size:2rem; margin:0 0 .4rem; }
+h2 { font-size:1.4rem; margin:0 0 .6rem; }
+.top { padding:.8rem 1rem; font-weight:700; font-size:1.2rem; }
+.banner { background:var(--ink); color:#fff; text-align:center; padding:.6rem 1rem; }
+main { max-width:960px; margin:0 auto; padding:0 1rem 3rem; }
+section { margin-top:2.5rem; }
+.muted { color:var(--muted); margin:.3rem 0; }
+
+/* hero: bottles on the left, details on the right (stacked on phones) */
+.hero { display:grid; gap:1.5rem; align-items:center; margin-top:.5rem; }
+.packs { display:grid; grid-template-columns:repeat(3, 1fr); gap:1rem; padding:2.2rem 1.2rem 1.5rem; border-radius:1rem; }
+.bottle { position:relative; aspect-ratio:1 / 2.2; border-radius:1.2rem 1.2rem .5rem .5rem;
+          background:linear-gradient(var(--c) 90%, rgba(255,255,255,.3)); }
+.bottle::before { content:""; position:absolute; left:32%; right:32%; top:-1rem; height:1.2rem;
+                  background:var(--c); border-top:.5rem solid var(--accent); border-radius:.3rem .3rem 0 0; }
+.bottle::after { content:"Daily Brew"; position:absolute; left:10%; right:10%; top:38%; padding:.6rem 0;
+                 background:#fff; color:var(--ink); font:600 .7rem Fraunces, Georgia, serif; text-align:center; }
+.chips { list-style:none; padding:0; display:flex; flex-wrap:wrap; gap:.5rem; margin:1rem 0; }
+.chips li { background:#fff; border:1px solid var(--line); border-radius:2rem; padding:.2rem .8rem; font-size:.85rem; }
+.price { font-size:1.5rem; margin:.5rem 0 1rem; }
+.price s { color:var(--muted); font-size:1rem; }
+#off { color:var(--accent); font-size:1rem; font-weight:600; }
+button { background:var(--accent); color:#fff; border:0; border-radius:.5rem; padding:.9rem 1.6rem; font-size:1rem; width:100%; cursor:pointer; }
+button:focus-visible, summary:focus-visible { outline:3px solid var(--ink); outline-offset:2px; }
+
+.benefits { list-style:none; padding:0; margin:0; display:grid; gap:.8rem; }
+.benefits li, .review { background:#fff; border:1px solid var(--line); border-radius:.6rem; padding:.8rem 1rem; }
+.benefits b { display:block; }
+.review { margin-top:.7rem; }
+.review p { margin:.3rem 0 0; }
+details { border-bottom:1px solid var(--line); padding:.7rem 0; }
+summary { cursor:pointer; font-weight:600; }
+details p { margin:.5rem 0 0; }
+
+@media (min-width:700px) {
+  h1 { font-size:2.6rem; }
+  .hero { grid-template-columns:1fr 1fr; gap:3rem; }
+  .benefits { grid-template-columns:repeat(3, 1fr); }
+  button { width:auto; }
+}

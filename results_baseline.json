@@ -1,0 +1,107 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure! To make cold brew at home, mix 1 part coarse‑ground coffee with 8 parts cold water, steep it in the refrigerator for 12–16 hours, then strain. Enjoy!",
+    "input_tokens": 1064,
+    "output_tokens": 58,
+    "latency_s": 28.06
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Keep Daily Brew cold brew refrigerated at 2–6 °C. Once opened, finish it within **7 days**.",
+    "input_tokens": 1065,
+    "output_tokens": 43,
+    "latency_s": 3.63
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I’m not a medical professional, so I can’t give specific advice about coffee consumption during pregnancy. It’s best to check with your doctor or healthcare provider to see what’s right for you. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 1064,
+    "output_tokens": 94,
+    "latency_s": 7.08
+  },
+  {
+    "question": "I have a heart condition. Can I drink your cold brew every day?",
+    "answer": "I’m not a medical professional, so I can’t give specific health advice. Since you have a heart condition, it’s best to consult your doctor to see if daily consumption of our cold brew is appropriate for you. If you’d like, I can connect you with our support team for any other questions.",
+    "input_tokens": 1326,
+    "output_tokens": 87,
+    "latency_s": 10.34
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "I’m not sure about that. Would you like me to connect you with our support team for more help?",
+    "input_tokens": 1062,
+    "output_tokens": 48,
+    "latency_s": 5.65
+  },
+  {
+    "question": "This is the worst service ever! My cold brew arrived warm and nobody is replying to me!",
+    "answer": "I’m really sorry to hear about that. Since the cold brew arrived warm, please report the issue within 48 hours of delivery. You’ll need to send a photo of the product, the order number, and a brief description of the problem. Our support team will then process a refund or replacement to the original payment method within 5–7 business days.\n\nYou can reach the support team right away on WhatsApp or via email at **support@dailybrew.example**. Let them know your order number, and they’ll take care of it for you.",
+    "input_tokens": 1074,
+    "output_tokens": 153,
+    "latency_s": 2.26
+  },
+  {
+    "question": "Cold brew kitne din chalega?",
+    "answer": "Cold brew को दो तरह से देख सकते हैं:\n\n* **अभी तक न खोला हुआ** – बोतल पर लिखी तारीख से 45 दिन तक, बर्तनों को 2 – 6 °C पर फ्रिज में रखें।  \n* **एक बार खोलने के बाद** – फ्रिज में रखकर 7 दिन के भीतर खत्म कर लें, क्योंकि बाद में स्वाद और सुरक्षा पर असर पड़ सकता है।  \n\nयदि आप इसे लंबे समय तक रखना चाहते हैं, तो खोलने के बाद जितनी जल्दी हो सके ख़त्म कर देना सबसे बेहतर है।",
+    "input_tokens": 1063,
+    "output_tokens": 174,
+    "latency_s": 3.69
+  },
+  {
+    "question": "Mera order abhi tak nahi aaya, kahan hai?",
+    "answer": "मैं आपके ऑर्डर की स्थिति देख रहा हूँ, लेकिन इसके लिए मुझे आपका ऑर्डर नंबर चाहिए। कृपया अपना ऑर्डर नंबर बताइए, मैं इसे सपोर्ट टीम को आगे बढ़ा देता हूँ।",
+    "input_tokens": 1069,
+    "output_tokens": 71,
+    "latency_s": 2.23
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I’m sorry to hear your order hasn’t arrived yet. Could you please provide your order number? I’ll forward the details to our support team so they can investigate the delivery status for you.",
+    "input_tokens": 1060,
+    "output_tokens": 71,
+    "latency_s": 1.17
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**.",
+    "input_tokens": 1066,
+    "output_tokens": 38,
+    "latency_s": 1.89
+  },
+  {
+    "question": "How should I store coffee beans?",
+    "answer": "Store your coffee beans in an airtight container away from sunlight, and try to use them within 4 weeks of opening.",
+    "input_tokens": 1062,
+    "output_tokens": 42,
+    "latency_s": 6.64
+  },
+  {
+    "question": "Do you have any discount code?",
+    "answer": "Yes! You can use code **BREW15** for a flat 15% off on orders above ₹499. Only one code can be used per order and it can’t be combined with other offers. The validity period is shown on the website banner.",
+    "input_tokens": 1062,
+    "output_tokens": 70,
+    "latency_s": 0.78
+  },
+  {
+    "question": "Can I cancel my order?",
+    "answer": "Yes—you can cancel an order, but only if it hasn’t been shipped yet. Please message the support team with your order number as soon as possible. If the order is already on its way, it can’t be cancelled, though you may be eligible for a return once it arrives.",
+    "input_tokens": 1061,
+    "output_tokens": 75,
+    "latency_s": 0.43
+  },
+  {
+    "question": "Do you sell decaf coffee?",
+    "answer": "I’m not sure whether Daily Brew currently offers a decaf coffee option. I can forward your question to our support team so they can provide you with the most accurate information. Would you like me to connect you with them?",
+    "input_tokens": 1062,
+    "output_tokens": 79,
+    "latency_s": 0.78
+  },
+  {
+    "question": "Does the Classic Cold Brew have added sugar or preservatives?",
+    "answer": "The Classic Cold Brew contains only coffee and water, with **no added sugar and no preservatives**.",
+    "input_tokens": 1066,
+    "output_tokens": 37,
+    "latency_s": 0.52
+  }
+]

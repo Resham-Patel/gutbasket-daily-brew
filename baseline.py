@@ -6,7 +6,7 @@ def load_kb():
     text = ""
     for path in sorted(glob.glob("kb/*")):
         text += open(path, encoding="utf-8").read() + "\n"
-        return text
+    return text
 SYSTEM_PROMPT = """You are Brew Buddy, the friendly assistant for Daily Brew coffee.
 Answer ONLY using the knowledge base below. If the answer is not in it, say you
 are not sure and offer to connect the customer to the support team.
@@ -34,6 +34,6 @@ if __name__ == "__main__":
     questions = [q.strip() for q in open("eval/questions.txt", encoding="utf-8")
                 if q.strip()]
     results = [answer(q) for q in questions]
-    json.dump(results, open("results_baseline.json", "w"), indent=2,
-            ensure_ascii=False)
+    json.dump(results, open("results_baseline.json", "w", encoding="utf-8"),
+              indent=2, ensure_ascii=False)
     print("done:", len(results), "questions")
