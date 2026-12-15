@@ -2,7 +2,7 @@
 
 I used Claude (chat app) for this whole assignment. The conversation is saved in this folder:
 
-- `session-1-claude-chat.md`: the full conversation, copied as it happened. I did not edit it.
+- `prompts.md`: the full conversation, copied as it happened. I did not edit it.
 
 Key moments in the session, in order:
 
