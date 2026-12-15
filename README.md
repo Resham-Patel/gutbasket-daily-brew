@@ -34,7 +34,7 @@ cost per question (USD) = (avg_input_tokens x input_price + avg_output_tokens x 
 cost per 1,000 questions (Rs) = cost per question x 1,000 x USD_to_INR
 ```
 
-Inputs: model `openai/gpt-oss-120b` on Groq, input $0.33 per 1M tokens, output $0.71 per 1M tokens, 1 USD = ₹92.4. Prices and exchange rate checked on **[DATE I CHECKED]**; they change, so re-check before reusing.
+Inputs: model `openai/gpt-oss-120b` on Groq, input $0.33 per 1M tokens, output $0.71 per 1M tokens, 1 USD = ₹92.4. Prices and exchange rate checked on **14th Dec 2026**; they change, so re-check before reusing.
 Example (baseline): (1082 x 0.33 + 76 x 0.71) / 1,000,000 x 1,000 x 92.4 = ₹37.97.
 
 **What the numbers say**
