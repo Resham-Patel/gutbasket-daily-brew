@@ -37,20 +37,6 @@ I am not doing Part C or any Bonus item.
     └── products/         one JSON file per product
 ```
 
-## How to run
-```
-python -m venv venv
-venv\Scripts\activate                 # macOS/Linux: source venv/bin/activate
-pip install -r requirements.txt
-copy .env.example .env                # then add my own GROQ_API_KEY
-
-python baseline.py                    # results_baseline.json
-python brewbuddy.py                   # results_mine.json
-python measure.py                     # comparison table
-
-cd partA
-python -m http.server 8000            # open http://localhost:8000
-```
 
 ## Part B rules
 - Provider: Groq, model `openai/gpt-oss-120b` for both versions, so the comparison is fair. Groq retired the older Llama models in Aug 2026, so do not suggest them.
