@@ -44,15 +44,6 @@ Example (baseline): (1082 x 0.33 + 76 x 0.71) / 1,000,000 x 1,000 x 92.4 = ₹37
 - 3 of 15 questions (2 order-status, 1 off-topic) skip the LLM completely. The other 12 average about 400 input tokens per call.
 - Quality: 14/15 vs 11/15, marked by me by hand against `eval/expected.md` (not an LLM judge).
 
-## What I built and why
-I picked **retrieval** as the main saver, plus a **skip-the-LLM** shortcut. Both use the same model as the baseline, so the saving comes from sending fewer tokens and making fewer calls, not from using a weaker model.
-
-1. **Retrieval:** BM25 keyword search (`rank-bm25`) over the 18 KB entries, send the top 3. Chosen because the KB is small and keyword-heavy, so it is cheap, fast, needs no embedding model and is easy to explain.
-2. **Order-status shortcut:** questions like "my order hasn't arrived" get a fixed hand-over reply asking for the order number. No LLM call, and it cannot invent tracking info.
-3. **No-match shortcut:** if no KB entry matches at all (for example the IPL question), a fixed "I only help with Daily Brew" reply.
-4. **Safety guards:** medical words always bring in `kb-003` (never give medical advice), complaint words always bring in `kb-011` (damaged items) and `kb-018` (support hours).
-5. **Hinglish hints:** a small word map (din, chalega, kitne...) so English KB search can match Roman-script Hindi.
-
 ## Part A: product page
 Plain HTML, CSS and JavaScript in `partA/`. The page is an empty template; `app.js` fills it from JSON.
 
